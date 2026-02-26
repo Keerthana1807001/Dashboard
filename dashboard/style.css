@@ -1,0 +1,97 @@
+/* Main App Background */
+.stApp {
+    background-color: #0078D4;
+    /* Deep Dashboard Blue */
+}
+
+/* Sidebar Styling: A white vertical rounded container */
+[data-testid="stSidebar"] {
+    background-color: white !important;
+    border-radius: 30px;
+    margin: 15px;
+    height: calc(100vh - 30px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #f0f0f0;
+}
+
+[data-testid="stSidebar"] section {
+    background-color: white !important;
+}
+
+[data-testid="stSidebar"] .stButton button {
+    background-color: white;
+    color: #555;
+    border: 1px solid #eee;
+    border-radius: 20px;
+    /* Pill shape */
+    margin-bottom: 6px;
+    width: 100%;
+    text-align: center;
+    padding: 8px 12px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stSidebar"] .stButton button:hover {
+    background-color: #f0f7ff;
+    border-color: #0078D4;
+    color: #0078D4;
+    transform: translateY(-1px);
+}
+
+/* Primary buttons for selected month */
+[data-testid="stSidebar"] .stButton button[kind="primary"] {
+    background-color: #0078D4;
+    color: white;
+    border: none;
+}
+
+/* Metric Cards */
+.metric-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid #f0f0f0;
+    margin-bottom: 10px;
+}
+
+.metric-text {
+    flex: 1;
+}
+
+.metric-label {
+    font-size: 13px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.metric-value {
+    font-size: 26px;
+    font-weight: 700;
+    color: #333;
+}
+
+.metric-icon {
+    width: 60px;
+    height: 60px;
+}
+
+/* High Fidelity Chart Containers */
+.chart-container {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 1px solid #eef0f2;
+}
+
+h3 {
+    color: #333 !important;
+    font-size: 18px !important;
+    margin-bottom: 15px !important;
+}
