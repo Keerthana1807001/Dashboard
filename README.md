@@ -1,4 +1,4 @@
-# Motorola Sales Dashboard
+#Sales Dashboard
 
 This is a dynamic, interactive dashboard built with Streamlit and Plotly to visualize Motorola sales data across India.
 
